@@ -2,13 +2,13 @@
 
 # Gothic 3
 
-## Dialogregie 0.5.6
+## Dialogkamera 0.5.6
 
-**DE** · Beruhigt die Dialogkamera und macht Lippenbewegungen flüssiger.
+**DE** · Ersetzt die Standardansicht in Gesprächen durch moderne Kameraperspektiven mit Nahaufnahmen und fließenden Übergängen.
 
-**EN** · Smooths out dialogue camera movements and lip animations.
+**EN** · Replaces the default dialogue view with modern camera angles, close-ups and smooth transitions.
 
-[**Download ZIP** · 255 KB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/g3-dialogregie-v0.5.6/Gothic-3-Dialogregie-0.5.6.zip)
+[**Download ZIP** · 256 KB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/g3-dialogregie-v0.5.6/Gothic-3-Dialogkamera-0.5.6.zip)
 
 ## Glücksfunde 0.1.5
 
