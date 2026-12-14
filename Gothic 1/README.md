@@ -14,9 +14,9 @@
 
 ## Dialogkamera 1.0.31
 
-**DE** · Wechselt im Gespräch zwischen Nahaufnahmen, Schulterperspektiven und Ansichten beider Figuren. Kamerafahrten laufen über Schnitte hinweg weiter. Beim Lesen bleibt die Kamera auf ihrer Bahn.
+**DE** · Wechselt im Gespräch zwischen Nahaufnahmen, Schulterperspektiven und Ansichten beider Figuren.
 
-**EN** · Switches between close-ups, over-the-shoulder shots and two-shots during dialogue. Camera moves continue across cuts and stay on course when a character reads.
+**EN** · Switches between close-ups, over-the-shoulder shots and two-shots during dialogue.
 
 [**Download ZIP** · 305 KB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/union-dialogkamera-v1.0.31/Union-Dialogkamera-1.0.31.zip)
 
