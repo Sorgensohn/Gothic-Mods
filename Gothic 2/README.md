@@ -54,8 +54,8 @@
 
 ## Stoffphysik 0.3.0
 
-**DE** · Lässt Kleidung und Roben bei Bewegungen mitschwingen. In Gothic II bleibt das Altartuch im Kloster ruhig. Benötigt GD3D11 17.9.7 mit Standard-Shadern.
+**DE** · Lässt Kleidung und Roben bei Bewegungen mitschwingen. Benötigt GD3D11 17.9.7 mit Standard-Shadern.
 
-**EN** · Makes clothing and robes sway as characters move. In Gothic II, the monastery altar cloth stays still. Requires GD3D11 17.9.7 with default shaders.
+**EN** · Makes clothing and robes sway as characters move. Requires GD3D11 17.9.7 with default shaders.
 
 [**Download ZIP** · 160 KB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/union-stoffphysik-v0.3.0/Union-Stoffphysik-Gothic-II-0.3.0.zip)
