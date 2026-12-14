@@ -12,13 +12,21 @@
 
 [**Download ZIP** · 49.3 MB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/union-lippensynchron-v0.6.0/Union-Lippensynchron-0.6.0.zip)
 
-## Dialogkamera 1.0.28
+## Dialogkamera 1.0.31
 
-**DE** · Wechselt in Gesprächen zwischen Nahaufnahmen und modernen Schulterperspektiven.
+**DE** · Wechselt im Gespräch zwischen Nahaufnahmen, Schulterperspektiven und Ansichten beider Figuren. Kamerafahrten laufen über Schnitte hinweg weiter. Beim Lesen bleibt die Kamera auf ihrer Bahn.
 
-**EN** · Switches between close-ups and over-the-shoulder shots during conversations.
+**EN** · Switches between close-ups, over-the-shoulder shots and two-shots during dialogue. Camera moves continue across cuts and stay on course when a character reads.
 
-[**Download ZIP** · 293 KB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/union-dialogkamera-v1.0.28/Union-Dialogkamera-1.0.28.zip)
+[**Download ZIP** · 305 KB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/union-dialogkamera-v1.0.31/Union-Dialogkamera-1.0.31.zip)
+
+## Kopfmodelle 0.8.2
+
+**DE** · Überarbeitet die Köpfe von Figuren in Gothic 1 mit dreidimensionalen Frisuren und Bärten. Benötigt Gothic I 1.08k mit Union.
+
+**EN** · Updates character heads in Gothic 1 with 3D hairstyles and beards. Requires Gothic I 1.08k with Union.
+
+[**Download ZIP** · 36.6 MB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/union-kopfmodelle-gothic-i-v0.8.2/Union-Kopfmodelle-Gothic-I-0.8.2.zip)
 
 ## Dialogruhe 0.2.0
 
