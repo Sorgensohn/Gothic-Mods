@@ -4,9 +4,9 @@
 
 ## Risen Combat 0.4.5
 
-**DE** · Bringt den Nahkampf aus Risen nach Gothic 3. Version 0.4.5 behebt einen Absturz bei NPC-Paraden und korrigiert die Namenserkennung bei der Schadensberechnung.
+**DE** · Bringt den Nahkampf aus Risen nach Gothic 3.
 
-**EN** · Brings Risen’s melee combat to Gothic 3. Version 0.4.5 fixes a crash during NPC parry checks and corrects how NPC names are read when calculating damage.
+**EN** · Brings Risen’s melee combat to Gothic 3.
 
 [**Download ZIP** · 670.2 MB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/g3-adanos-1.2.0-risen-combat-0.4.5/Gothic-3-Adanos-Engine-1.2.0-Risen-Combat-0.4.5.zip)
 
