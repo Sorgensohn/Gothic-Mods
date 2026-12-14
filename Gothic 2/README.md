@@ -12,13 +12,21 @@
 
 [**Download ZIP** · 49.3 MB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/union-lippensynchron-v0.6.0/Union-Lippensynchron-0.6.0.zip)
 
-## Dialogkamera 1.0.28
+## Dialogkamera 1.0.31
 
-**DE** · Wechselt in Gesprächen zwischen Nahaufnahmen und modernen Schulterperspektiven.
+**DE** · Wechselt im Gespräch zwischen Nahaufnahmen, Schulterperspektiven und Ansichten beider Figuren. Kamerafahrten laufen über Schnitte hinweg weiter. Beim Lesen bleibt die Kamera auf ihrer Bahn.
 
-**EN** · Switches between close-ups and over-the-shoulder shots during conversations.
+**EN** · Switches between close-ups, over-the-shoulder shots and two-shots during dialogue. Camera moves continue across cuts and stay on course when a character reads.
 
-[**Download ZIP** · 293 KB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/union-dialogkamera-v1.0.28/Union-Dialogkamera-1.0.28.zip)
+[**Download ZIP** · 305 KB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/union-dialogkamera-v1.0.31/Union-Dialogkamera-1.0.31.zip)
+
+## Kopfmodelle 0.12.8
+
+**DE** · Überarbeitet die Köpfe von Figuren in Gothic 2 mit dreidimensionalen Frisuren und Bärten. Benötigt Die Nacht des Raben 2.6 mit Union. Die zusätzlichen Mundbewegungen erfordern Union Lippensynchron ab 0.6.0.
+
+**EN** · Updates character heads in Gothic 2 with 3D hairstyles and beards. Requires Night of the Raven 2.6 with Union. Additional mouth animations require Union Lippensynchron 0.6.0 or later.
+
+[**Download ZIP** · 160.5 MB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/union-kopfmodelle-gothic-ii-v0.12.8/Union-Kopfmodelle-0.12.8.zip)
 
 ## Dialogruhe 0.2.0
 
