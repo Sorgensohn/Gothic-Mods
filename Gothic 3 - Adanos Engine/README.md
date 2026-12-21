@@ -16,16 +16,32 @@
 
 **EN** · The camera switches between close-ups and over-the-shoulder shots during conversations.
 
-[**Download ZIP** · 245 KB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/g3-adanos-1.3.1-dialogkamera-1.0.4/Gothic-3-Adanos-Engine-1.3.1-Dialogkamera-1.0.4.zip)
+[**Download ZIP** · 333 KB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/g3-adanos-1.3.1-dialogkamera-1.0.4/Gothic-3-Adanos-Engine-1.3.1-Dialogkamera-1.0.4.zip)
 
 ## Installation
 
-**DE** · Beide Mods benötigen [Adanos Engine 1.3.1](https://github.com/RealBercik/Adanos-Engine-for-Gothic-3/releases/tag/v1.3.1), Windows 64 Bit und Gothic 3 mit Community Patch 1.75.14. Die Anleitung steht in `README.txt` im jeweiligen ZIP.
+**DE** · Beide Mods funktionieren einzeln. Du brauchst Windows 64 Bit, Gothic 3 mit Community Patch 1.75.14 und [Adanos Engine 1.3.1](https://github.com/RealBercik/Adanos-Engine-for-Gothic-3/releases/tag/v1.3.1). Die Anleitung steht in `README.txt` im jeweiligen ZIP.
 
-**EN** · Both mods require [Adanos Engine 1.3.1](https://github.com/RealBercik/Adanos-Engine-for-Gothic-3/releases/tag/v1.3.1), 64-bit Windows and Gothic 3 with Community Patch 1.75.14. See `README_EN.txt` in each ZIP.
+**EN** · Each mod works on its own. You need 64-bit Windows, Gothic 3 with Community Patch 1.75.14 and [Adanos Engine 1.3.1](https://github.com/RealBercik/Adanos-Engine-for-Gothic-3/releases/tag/v1.3.1). See `README_EN.txt` in the ZIP.
 
-### Optional – Beide Mods zusammen installieren / Install both mods together
+## Beide Mods zusammen verwenden (optional)
 
-**DE** · Entpacke beide ZIPs. Kopiere den Inhalt von `Risen Combat` und `Dialogkamera` neben dieselbe `adanos.exe` und führe die Data-Ordner zusammen. Öffne `Beide-Mods-Start.cmd` aus dem Kamerapaket. Die Anleitung für den Einzelstart bei gemeinsamer Installation steht in beiden ZIPs.
+Dialogkamera 1.0.4 und Risen Combat 0.4.9 sind mit Adanos 1.3.1 miteinander kompatibel.
 
-**EN** · Extract both ZIPs. Copy the contents of `Risen Combat` and `Dialogkamera` next to the same `adanos.exe` and merge the Data folders. Run `Beide-Mods-Start.cmd` from the camera package. Both ZIPs explain how to launch just one mod when both are installed.
+1. Richte Adanos einmal nach der Anleitung in einem der ZIPs ein. Schließe das Spiel.
+2. Entpacke beide ZIPs. Kopiere den Inhalt von `Risen Combat` und `Dialogkamera` in denselben Ordner wie `adanos.exe`. Führe gleichnamige Ordner zusammen.
+3. Öffne `Dialogkamera-Start.exe`. Beide Mods starten automatisch.
+
+## Use both mods together (optional)
+
+Dialogkamera 1.0.4 and Risen Combat 0.4.9 are compatible with each other on Adanos 1.3.1.
+
+1. Set up Adanos once using the instructions in either ZIP. Close the game.
+2. Extract both ZIPs. Copy the contents of `Risen Combat` and `Dialogkamera` into the same folder as `adanos.exe`. Merge folders with the same name.
+3. Run `Dialogkamera-Start.exe`. Both mods start automatically.
+
+| Bei gemeinsamer Installation | With both installed | Start |
+| --- | --- | --- |
+| Beide Mods | Both mods | `Dialogkamera-Start.exe` |
+| Nur Risen Combat | Risen Combat only | `RisenCombat-Start.exe` |
+| Nur Dialogkamera | Camera only | `Nur-Dialogkamera.exe` |
