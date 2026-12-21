@@ -60,13 +60,13 @@
 
 [**Download ZIP** · 53 KB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/union-klareklingen-v1.0.0/Union-KlareKlingen-1.0.0.zip)
 
-## Vielfalt 1.0.0
+## Vielfalt 1.2.1
 
-**DE** · Verteilt unterschiedliche Kleidungs- und Rüstungsvarianten auf NPCs und gibt Kreaturen neue Farbvarianten.
+**DE** · Variiert die Farben von Kleidung, Rüstungen und Kreaturen und gibt Orks unterschiedliche Kriegsbemalungen.
 
-**EN** · Gives NPCs a variety of clothing and armor styles and adds color variations to creatures.
+**EN** · Varies the colors of clothing, armor, and creatures and gives orcs different war paint patterns.
 
-[**Download ZIP** · 80.9 MB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/union-vielfalt-v1.0.0/Union-Vielfalt-Gothic-I-1.0.0.zip)
+[**Download ZIP** · 83.4 MB](https://github.com/Sorgensohn/Gothic-Mods/releases/download/union-vielfalt-v1.2.1/Union-Vielfalt-Gothic-I-1.2.1.zip)
 
 ## Stoffphysik 0.3.0
 
